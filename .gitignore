@@ -1,0 +1,8 @@
+# xDev-SVG
+*.a
+*.exe
+*.svg
+lib
+tmp
+
+.vscode
